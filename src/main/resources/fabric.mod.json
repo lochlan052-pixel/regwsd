@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "coconut",
+  "version": "${version}",
+  "name": "Coconut Client",
+  "description": "Coconut Client: a modular utility client with a space-themed click GUI.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.coconut.CoconutClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
